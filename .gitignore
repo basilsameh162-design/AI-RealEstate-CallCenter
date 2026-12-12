@@ -1,0 +1,27 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+
+# Audio files
+audio_output/
+test_audio/
+*.wav
+*.mp3
+*.ogg
+*.m4a
+
+# Environment and local database files
+*.db
+*.sqlite3
